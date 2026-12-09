@@ -1,0 +1,23 @@
+**HACK3RS K3YB0ARD 3.0**
+
+- [Home](Home)
+- [What this keyboard is](What-this-keyboard-is)
+- [What is new in 3.0](What-is-new-in-3-0)
+- [Get started](Get-started)
+- [Where everything lives](Where-everything-lives)
+- [The keyboard itself](The-keyboard-itself)
+- [Themes and backgrounds](Themes-and-backgrounds)
+- [Appearance Studio](Appearance-Studio)
+- [Layout and sizing](Layout-and-sizing)
+- [Keys, remapping and key look](Keys-remapping-and-key-look)
+- [Font library](Font-library)
+- [Typing and prediction](Typing-and-prediction)
+- [Gestures and hardware keys](Gestures-and-hardware-keys)
+- [Sounds and haptics](Sounds-and-haptics)
+- [Tools](Tools) — clipboard, snippets, macros, per-app themes
+- [Emoji picker](Emoji-picker)
+- [Gamepad panel](Gamepad-panel)
+- [Advanced settings](Advanced-settings)
+- [Backup, reset and privacy](Backup-reset-and-privacy)
+- [Troubleshooting](Troubleshooting)
+- [What does not work yet](What-does-not-work-yet)
